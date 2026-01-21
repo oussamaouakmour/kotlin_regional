@@ -33,7 +33,7 @@ fun filterCustom(list: List<Int>, condition: (Int) -> Boolean): List<Int> {
 Créer une fonction compose qui prend deux fonctions (Int) -> Int et
 retourne une nouvelle fonction (Int) -> Int qui applique
 la première fonction au résultat de la deuxième. */
-fun main(){
+/*fun main(){
     val lisnnn = mutableListOf<Int>(1,2,3,4)
 
     applyToEach(lisnnn){
@@ -49,4 +49,4 @@ fun main(){
         println(grands) // [6, 7, 8, 9, 10]
     }
 
-}
+}*/
